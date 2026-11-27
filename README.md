@@ -51,7 +51,7 @@ Then, the minigame itself connects to the server and emits `typerStart` after th
 
 ![](docs/DEVIANT.png)
 
-When time goes out, server emits a `typerGameOver` event with current highscore as its data. At the moment, this project doesn't implement 
+When time goes out, server emits a `typerGameOver` event with current highscore as its data. At the moment, this project doesn't implement highscore database and is far from complete, but at least it's there.
 
 ![](docs/typergameover.png)
 
