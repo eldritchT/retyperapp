@@ -1,0 +1,22 @@
+[project]
+name = "retyperapp"
+version = "0.1.0"
+description = "Reverse-engineered backend for Nikita Kryukov's typer.app minigame from passwordpassword.online"
+readme = "README.md"
+authors = [
+    { name = "eldritchT", email = "e7toss@proton.me" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.14.5",
+    "python-decouple>=3.8",
+    "python-socketio>=5.18.1",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+retyperapp = "retyperapp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"

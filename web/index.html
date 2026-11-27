@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" style="overflow-y: hidden;">
+<head>
+    <title id="title">typer.app</title>
+    <link rel="icon" type="image/x-icon" href="/static/assets/favicon.png">
+    <script src="https://cdn.socket.io/4.5.3/socket.io.min.js"
+        integrity="sha384-WPFUvHkB1aHA5TDSZi6xtDgkF0wXJcIIxXhC6h8OT8EH3fC5PWro5pWJ1THjcfEi"
+        crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="darkreader-lock">
+
+</head>
+
+
+<body style="margin: 0;">
+    <style>
+        @font-face {
+            font-family: 'QuinqueFive';
+            src: url('quinquefive.regular.ttf');
+        }
+
+        body {
+            background-color: #0d0d14;
+        }
+    </style>
+    <canvas id="canvas" style="width: 100%; height: 100%;"></canvas>
+    <audio id="corrSFX" src="/static/audio/correct.mp3"></audio>
+    <audio id="loseSFX" src="/static/audio/lose.mp3"></audio>
+    <audio id="cdSFX" src="/static/audio/countrown.mp3"></audio>
+    <audio id="wrongSFX" src="/static/audio/wrong.mp3"></audio>
+    <audio id="gameTheme" src="/static/audio/14.mp3"></audio>
+
+    <script src="/static/typer.js"></script>
+</body>
